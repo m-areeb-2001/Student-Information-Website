@@ -1,0 +1,72 @@
+[
+  {
+    "code": "CS101",
+    "title": "Introduction to Programming",
+    "instructor": "Dr. Muhammad Ali",
+    "department": "Computer Science",
+    "credits": 3,
+    "description": "Fundamental programming concepts using Python. Covers variables, data types, control structures, functions, and basic algorithms.",
+    "enrolledStudents": ["S001", "S002", "S003", "S005", "S006"],
+    "semester": "Fall 2024"
+  },
+  {
+    "code": "CS201",
+    "title": "Data Structures and Algorithms",
+    "instructor": "Dr. Ahmed Raza",
+    "department": "Computer Science",
+    "credits": 4,
+    "description": "Advanced data structures including arrays, linked lists, stacks, queues, trees, and graphs. Algorithm analysis and complexity.",
+    "enrolledStudents": ["S001", "S002", "S004", "S005"],
+    "semester": "Fall 2024"
+  },
+  {
+    "code": "CS301",
+    "title": "Database Management Systems",
+    "instructor": "Dr. Zainab Malik",
+    "department": "Computer Science",
+    "credits": 3,
+    "description": "Database design, SQL queries, normalization, transaction management, and database administration.",
+    "enrolledStudents": ["S001", "S003", "S004"],
+    "semester": "Fall 2024"
+  },
+  {
+    "code": "IS301",
+    "title": "Web Development",
+    "instructor": "Dr. Hassan Shah",
+    "department": "Information Science",
+    "credits": 3,
+    "description": "Modern web development using HTML, CSS, JavaScript, React, and Node.js. Full-stack development concepts.",
+    "enrolledStudents": ["S002", "S003", "S006"],
+    "semester": "Fall 2024"
+  },
+  {
+    "code": "IS401",
+    "title": "Information Systems Design",
+    "instructor": "Dr. Fatima Qureshi",
+    "department": "Information Science",
+    "credits": 4,
+    "description": "System analysis and design methodologies. Requirements engineering, UML modeling, and software design patterns.",
+    "enrolledStudents": ["S001", "S002", "S004", "S006"],
+    "semester": "Fall 2024"
+  },
+  {
+    "code": "IS402",
+    "title": "Cloud Computing",
+    "instructor": "Dr. Usman Ali",
+    "department": "Information Science",
+    "credits": 3,
+    "description": "Cloud computing fundamentals, deployment models, AWS services, containerization, and serverless architectures.",
+    "enrolledStudents": ["S003", "S004", "S006"],
+    "semester": "Fall 2024"
+  },
+  {
+    "code": "CS302",
+    "title": "Software Engineering",
+    "instructor": "Dr. Nadia Khan",
+    "department": "Computer Science",
+    "credits": 3,
+    "description": "Software development lifecycle, agile methodologies, testing strategies, and project management.",
+    "enrolledStudents": ["S005"],
+    "semester": "Fall 2024"
+  }
+]

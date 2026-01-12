@@ -1,0 +1,68 @@
+[
+  {
+    "id": "S001",
+    "name": "Sameer Hassan",
+    "department": "Information Science",
+    "email": "sameer.hassan@ssuet.edu.pk",
+    "phone": "+92-300-1234567",
+    "gpa": 3.8,
+    "photo": "https://ui-avatars.com/api/?name=Sameer+Hassan&size=200&background=0d6efd&color=fff",
+    "enrolledCourses": ["CS101", "CS201", "CS301", "IS401"],
+    "achievements": ["ACH001", "ACH002", "ACH005"]
+  },
+  {
+    "id": "S002",
+    "name": "Esha Asim",
+    "department": "Information Science",
+    "email": "esha.asim@ssuet.edu.pk",
+    "phone": "+92-300-2345678",
+    "gpa": 3.9,
+    "photo": "https://ui-avatars.com/api/?name=Esha+Asim&size=200&background=198754&color=fff",
+    "enrolledCourses": ["CS101", "CS201", "IS301", "IS401"],
+    "achievements": ["ACH001", "ACH003", "ACH006"]
+  },
+  {
+    "id": "S003",
+    "name": "Umama Amjad",
+    "department": "Information Science",
+    "email": "umama.amjad@ssuet.edu.pk",
+    "phone": "+92-300-3456789",
+    "gpa": 3.7,
+    "photo": "https://ui-avatars.com/api/?name=Umama+Amjad&size=200&background=dc3545&color=fff",
+    "enrolledCourses": ["CS101", "CS301", "IS301", "IS402"],
+    "achievements": ["ACH002", "ACH004", "ACH007"]
+  },
+  {
+    "id": "S004",
+    "name": "Mohammad Muddassir Mansoori",
+    "department": "Information Science",
+    "email": "muddassir.mansoori@ssuet.edu.pk",
+    "phone": "+92-300-4567890",
+    "gpa": 3.85,
+    "photo": "https://ui-avatars.com/api/?name=Mohammad+Muddassir&size=200&background=ffc107&color=000",
+    "enrolledCourses": ["CS201", "CS301", "IS401", "IS402"],
+    "achievements": ["ACH001", "ACH005", "ACH008"]
+  },
+  {
+    "id": "S005",
+    "name": "Ali Ahmed",
+    "department": "Computer Science",
+    "email": "ali.ahmed@ssuet.edu.pk",
+    "phone": "+92-300-5678901",
+    "gpa": 3.6,
+    "photo": "https://ui-avatars.com/api/?name=Ali+Ahmed&size=200&background=6f42c1&color=fff",
+    "enrolledCourses": ["CS101", "CS201", "CS302"],
+    "achievements": ["ACH002", "ACH009"]
+  },
+  {
+    "id": "S006",
+    "name": "Fatima Khan",
+    "department": "Information Science",
+    "email": "fatima.khan@ssuet.edu.pk",
+    "phone": "+92-300-6789012",
+    "gpa": 3.95,
+    "photo": "https://ui-avatars.com/api/?name=Fatima+Khan&size=200&background=e83e8c&color=fff",
+    "enrolledCourses": ["CS101", "IS301", "IS401", "IS402"],
+    "achievements": ["ACH001", "ACH003", "ACH005", "ACH010"]
+  }
+]

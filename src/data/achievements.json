@@ -1,0 +1,82 @@
+[
+  {
+    "id": "ACH001",
+    "title": "Dean's Honor List",
+    "category": "Academic Excellence",
+    "description": "Achieved GPA above 3.75 for two consecutive semesters",
+    "icon": "🎓",
+    "students": ["S001", "S002", "S004", "S006"]
+  },
+  {
+    "id": "ACH002",
+    "title": "Programming Competition Winner",
+    "category": "Competitions",
+    "description": "First place in University Programming Contest 2024",
+    "icon": "🏆",
+    "students": ["S001", "S003", "S005"]
+  },
+  {
+    "id": "ACH003",
+    "title": "Web Development Excellence",
+    "category": "Technical Skills",
+    "description": "Outstanding performance in web development projects",
+    "icon": "💻",
+    "students": ["S002", "S006"]
+  },
+  {
+    "id": "ACH004",
+    "title": "Research Publication",
+    "category": "Research",
+    "description": "Published research paper in international conference",
+    "icon": "📚",
+    "students": ["S003"]
+  },
+  {
+    "id": "ACH005",
+    "title": "Best Project Award",
+    "category": "Projects",
+    "description": "Recognized for innovative final year project",
+    "icon": "⭐",
+    "students": ["S001", "S004", "S006"]
+  },
+  {
+    "id": "ACH006",
+    "title": "Hackathon Champion",
+    "category": "Competitions",
+    "description": "Won 24-hour hackathon competition",
+    "icon": "🚀",
+    "students": ["S002"]
+  },
+  {
+    "id": "ACH007",
+    "title": "Database Design Excellence",
+    "category": "Technical Skills",
+    "description": "Excellence in database design and optimization",
+    "icon": "🗄️",
+    "students": ["S003"]
+  },
+  {
+    "id": "ACH008",
+    "title": "Cloud Architecture Certificate",
+    "category": "Certifications",
+    "description": "AWS Certified Solutions Architect",
+    "icon": "☁️",
+    "students": ["S004"]
+  },
+  {
+    "id": "ACH009",
+    "title": "Open Source Contributor",
+    "category": "Community",
+    "description": "Active contributor to open source projects",
+    "icon": "🌐",
+    "students": ["S005"]
+  },
+  {
+    "id": "ACH010",
+    "title": "Student Leadership Award",
+    "category": "Leadership",
+    "description": "Recognized for exceptional leadership in student activities",
+    "icon": "👑",
+    "students": ["S006"]
+  }
+]

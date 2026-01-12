@@ -1,0 +1,56 @@
+SIR SYED UNIVERSITY OF ENGINEERING AND TECHNOLOGY
+PROJECT PROPOSAL
+Information Science
+Subject By: [Professor Name]
+PROJECT NAME:		Student Information Management
+					       Website (Cloud-Based Portal)
+GROUP MEMBERS NAME:
+Sameer Hassan (005), Esha Asim (018), Umama amjad(042)
+Mohammad Muddassir Mansoori (038).
+Information Science Department
+Sir Syed University of Engineering and Technology
+SIR SYED UNIVERSITY OF ENGINEERING AND TECHNOLOGY
+1. Project Title
+Student Information Management Website - A Cloud-Based Portal
+2. Objective
+The main goal of this project is to create a professional cloud-based website that displays student profiles, course information, and academic achievements in an organized and visually appealing manner. The website will be publicly accessible without requiring login, making it easy for anyone to browse and view student information.
+3. Problem Statement
+Universities need an efficient way to showcase student information, academic programs, and achievements to external stakeholders. Traditional methods lack proper organization and accessibility. This website provides a centralized, cloud-based platform where student data, courses, and achievements are beautifully presented with professional web layout and easy navigation.
+4. Proposed Solution
+A modern, responsive website built with React that presents student information in an organized manner. The website features multiple pages including Home (dashboard with statistics), Students Directory (browseable list with search), Student Profiles (detailed individual pages), Course Catalog, and Achievements Gallery. Data can be stored in JSON format. The website will be deployed on cloud platform (Vercel) for public access.
+5. Tools and Technologies
+Frontend: React
+Framework: Bootstrap 5 or Tailwind CSS (for responsive design)
+Data Storage: JSON files
+Cloud Hosting: Vercel (free hosting)
+Version Control: Git and GitHub
+6. Functional Requirements
+Display homepage with statistics (total students, courses, achievements).
+SIR SYED UNIVERSITY OF ENGINEERING AND TECHNOLOGY
+Show student directory with search and filter functionality.
+Display detailed student profiles with personal info, courses, and achievements.
+Present course catalog with course details and enrolled students.
+Showcase student achievements organized by categories.
+Implement responsive design working on all devices (mobile, tablet, desktop).
+Provide smooth navigation between pages with professional UI/UX.
+Deploy website on cloud for public access (no login required).
+7. Website Pages & Components:
+Home Page: Hero section, search bar, statistics cards, recent updates, footer.
+Students Page: Grid of student cards with photo, name, ID, department, and 'View Profile' button.
+Student Profile Page: Detailed view with personal info, enrolled courses, achievements, GPA, contact details.
+Courses Page: Course cards showing code, instructor, enrolled count, and 'View Details' link.
+Course Details Page: Course description, statistics, and list of enrolled students.
+Achievements Page: Achievement cards organized by category with icons and descriptions.
+Navigation Bar: Fixed header with logo and menu (Home, Students, Courses, Achievements, About).
+Footer: Copyright notice and university information.
+8. Benefits:
+Professional web layout with modern design
+Cloud-based and accessible from anywhere with internet
+No login required - easy public access to information
+Organized presentation of student data, courses, and achievements
+Responsive design works on all devices
+Search and filter functionality for easy navigation
+Excellent project for learning web development and cloud deployment
+Conclusion:
+The Student Information Management Website provides a modern, cloud-based solution for showcasing student profiles, academic courses, and achievements. It demonstrates professional web development skills including responsive design, information architecture, and cloud deployment. The project focuses on clean information organization and user-friendly navigation, making it an ideal platform for presenting university data to external stakeholders.
+---
